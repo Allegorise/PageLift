@@ -126,3 +126,7 @@ node src/build.js
 ```
 
 This rewrites `pagelift.html` with both bookmarks. No dependencies are needed beyond Node.js.
+
+## License
+
+[MIT](LICENSE) – Copyright (c) 2026 Pavla Novotná (Allegorise)
