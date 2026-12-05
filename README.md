@@ -5,7 +5,8 @@ Two browser bookmarks (bookmarklets) that convert web page content to Markdown �
 | | |
 | --- | --- |
 | **Type** | Bookmarklet (JavaScript bookmark), no installation |
-| **Files** | `pagelift.html` (both bookmarks and the instructions), `PageLift_SiteLift_demo.mp4` (demo video) |
+| **Files** | `pagelift.html` (both bookmarks and the instructions) |
+| **Demo** | [YouTube](https://youtu.be/ZfrnxHyMSZY) |
 | **Browser** | Edge, Chrome |
 | **Status** | Tested on a sample site; not yet tested on a real SharePoint site |
 | **Version** | 2026-12-05 |
@@ -16,7 +17,9 @@ Internal pages (SharePoint and similar) cannot be sent to AI tools as a link bec
 
 ## Demo video
 
-[PageLift_SiteLift_demo.mp4](PageLift_SiteLift_demo.mp4) – a short walkthrough of both bookmarks. The same video is embedded at the top of `pagelift.html`; keep the video file in the same folder as the page.
+[![Watch the PageLift and SiteLift demo on YouTube](https://img.youtube.com/vi/ZfrnxHyMSZY/hqdefault.jpg)](https://youtu.be/ZfrnxHyMSZY)
+
+[Watch the demo on YouTube](https://youtu.be/ZfrnxHyMSZY) – a short walkthrough of both bookmarks.
 
 ## What it contains
 
@@ -112,6 +115,7 @@ File name: `site-address-YYYY-MM-DD.md`. The file starts with a list of the page
 | 2026-12-05 | SiteLift: pages load in an isolated frame, with a new frame for each page |
 | 2026-12-05 | Whole app and documentation translated to English |
 | 2026-12-05 | Demo video added to `pagelift.html` and the README |
+| 2026-12-05 | Demo video now links to YouTube |
 
 ## Building from source
 

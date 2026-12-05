@@ -8,13 +8,12 @@ const blk=(id,h)=>`<textarea id="${id}" readonly>${esc(h)}</textarea>
 const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>PageLift</title>
 <style>body{font:16px/1.5 Segoe UI,Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#222}
 a.bm{display:inline-block;padding:12px 22px;background:#0460a9;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;cursor:grab;margin-right:12px}
-video{width:100%;border-radius:8px;background:#000;display:block}.nv{display:none;padding:10px 14px;background:#fff4e5;border-radius:6px}textarea{width:100%;height:90px;font:12px Consolas,monospace}code{background:#eee;padding:1px 5px;border-radius:3px}</style></head><body>
+a.yt{display:inline-block;position:relative;border-radius:8px;overflow:hidden;background:#111;color:#fff;text-decoration:none;font-weight:600;max-width:100%}a.yt img{display:block;max-width:100%}a.yt span{display:block;padding:10px 16px}textarea{width:100%;height:90px;font:12px Consolas,monospace}code{background:#eee;padding:1px 5px;border-radius:3px}</style></head><body>
 <h1>PageLift</h1>
 <p>Converts web page content to Markdown. Nothing to install and nothing is sent anywhere – everything runs in your browser.</p>
 <h2>Demo video</h2>
 <p>A short walkthrough of both bookmarks: PageLift saving a single page and SiteLift exporting a whole site.</p>
-<video controls preload="metadata" src="PageLift_SiteLift_demo.mp4" onerror="this.style.display='none';document.getElementById('nv').style.display='block'"></video>
-<p id="nv" class="nv">The video did not load. Keep <code>PageLift_SiteLift_demo.mp4</code> in the same folder as this page, or <a href="PageLift_SiteLift_demo.mp4">open the file directly</a>.</p>
+<p><a class="yt" href="https://youtu.be/ZfrnxHyMSZY" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/ZfrnxHyMSZY/hqdefault.jpg" alt="" onerror="this.remove()"><span>▶ Watch the demo on YouTube</span></a></p>
 <h2>1. Install</h2>
 <p>Show the favourites bar (<code>Ctrl+Shift+B</code>) and drag both buttons onto it:</p>
 <p><a class="bm" href="${esc(g)}">📋 PageLift</a><a class="bm" href="${esc(s)}">🗂️ SiteLift</a></p>
